@@ -5,7 +5,7 @@ Exposición de citas sobre Cuba y Fidel Castro en «Alarma», boletín del Fomen
 - Nueve salas con 38 citas literales, cada una enlazada a su párrafo.
 - Archivo con los 83 artículos completos que mencionan Cuba, Castro, Fidel, Guevara o La Habana, con buscador.
 
-Es una web estática: descarga la carpeta y abre `index.html`.
+Visítala en <https://streamcat-rep.github.io/alarma-cuba/> o descarga la carpeta y abre `index.html`.
 
 ## Fuentes
 
